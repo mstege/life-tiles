@@ -23,10 +23,19 @@ python main.py
 # → http://localhost:8000/wallpaper.png
 ```
 
+## GitHub Push
+
+Lokal ist bereits `git init` + Initial Commit gemacht. Auf github.com ein leeres Repo `life-tiles` erstellen, dann:
+
+```bash
+cd /path/to/life-tiles
+git remote add origin git@github.com:<user>/life-tiles.git
+git push -u origin main
+```
+
 ## Railway Deploy
 
-1. Repo pushen (siehe unten)
-2. Auf Railway: **New Project → Deploy from GitHub repo** → dieses Repo wählen
+1. Auf Railway: **New Project → Deploy from GitHub repo** → `life-tiles` wählen
 3. Railway erkennt Python via Nixpacks automatisch, Startkommando steht in `railway.json` / `Procfile`
 4. Optional unter **Variables** überschreiben: `START_DATE`, `YEARS`, `COLS`, `BG`, `FG`
 5. Unter **Settings → Networking → Generate Domain** eine öffentliche URL erzeugen
