@@ -42,11 +42,9 @@ def index():
     lived = max(0, (date.today() - start).days)
     remaining = max(0, total - lived)
     return (
-        f"<!DOCTYPE html><html><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>life-tiles</title><style>body{{margin:0;padding:20px;font-family:system-ui;background:#f5f5f5}}h1{{margin:0 0 20px}}img{{max-width:100%;height:auto;border:1px solid #ccc;border-radius:8px}}p{{color:#666;margin:5px 0}}</style></head><body>"
-        f"<h1>life-tiles</h1>"
+        f"<!DOCTYPE html><html><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1,viewport-fit=cover'><title>life-tiles</title><style>*{{margin:0;padding:0;box-sizing:border-box}}body{{width:100vw;height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#000}}img{{width:100%;max-width:1170px;height:auto;display:block}}info{{position:fixed;bottom:20px;left:20px;right:20px;background:rgba(0,0,0,0.8);color:#fff;padding:12px;border-radius:8px;font-size:12px;font-family:monospace;line-height:1.4}}</style></head><body>"
         f"<img src='/wallpaper.png' alt='Life Tiles Wallpaper'>"
-        f"<p>start: {start.isoformat()} | end: {end.isoformat()} | total: {total} days</p>"
-        f"<p>today: {date.today().isoformat()} | lived: {lived} | remaining: {remaining}</p>"
+        f"<info>start: {start.isoformat()} | end: {end.isoformat()}<br>today: {date.today().isoformat()} | lived: {lived}d | remaining: {remaining}d</info>"
         f"</body></html>",
         200,
         {"Content-Type": "text/html; charset=utf-8"},
