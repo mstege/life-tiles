@@ -27,13 +27,13 @@ def _cfg():
     end = start.replace(year=start.year + years)
     total_days = (end - start).days
     cols = int(os.environ.get("COLS", "50"))
-    bg = os.environ.get("BG", "#ffffff")
-    fg = os.environ.get("FG", "#000000")
+    bg = os.environ.get("BG", "#0D0D0D")
+    fg = os.environ.get("FG", "#E8E8E8")
     return start, end, total_days, cols, bg, fg
 
 
 CANVAS_W, CANVAS_H = 1170, 2532
-MARGIN_X, MARGIN_Y = 60, 120
+MARGIN_X, MARGIN_Y = 60, 280
 
 
 @app.route("/")
